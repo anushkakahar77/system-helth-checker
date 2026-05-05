@@ -75,5 +75,3 @@ Add this line:
 - HTML/CSS (for report output)
 
 ---
-
-*Built as part of a 4-month Cloud + DevOps learning roadmap*
