@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 
-# ============================================================
+
 # report.py — System Health Report Generator
 # Week 1 Project 1 | Cloud + DevOps Learning
-# ============================================================
+
 # What this does:
 #   1. Calls health.sh to collect system data
 #   2. Parses the raw output
@@ -13,7 +13,7 @@
 # Usage:
 #   python3 report.py
 #   python3 report.py --output /var/reports/
-# ============================================================
+
 
 import subprocess
 import datetime
@@ -22,9 +22,9 @@ import sys
 import socket
 import platform
 
-# ============================================================
+
 # STEP 1 — Run health.sh and capture output
-# ============================================================
+
 
 def run_health_check():
     """Run health.sh and return its output as a string."""
@@ -133,9 +133,9 @@ def get_system_data():
     return data
 
 
-# ============================================================
+
 # STEP 3 — Color helpers based on thresholds
-# ============================================================
+
 
 def status_color(value, warning=60, danger=80):
     """Return a CSS class based on value thresholds."""
@@ -161,9 +161,7 @@ def status_label(value, warning=60, danger=80):
     return ""
 
 
-# ============================================================
 # STEP 4 — Generate HTML report
-# ============================================================
 
 def generate_html_report(raw_output, data):
     """Build the full HTML report string."""
@@ -394,9 +392,7 @@ def generate_html_report(raw_output, data):
     return html
 
 
-# ============================================================
 # STEP 5 — Save the report
-# ============================================================
 
 def save_report(html_content, output_dir=None):
     """Save the HTML report to a file."""
@@ -415,9 +411,7 @@ def save_report(html_content, output_dir=None):
     return filepath
 
 
-# ============================================================
 # MAIN — Tie everything together
-# ============================================================
 
 def main():
     # Check for custom output directory argument
